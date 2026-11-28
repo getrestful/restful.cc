@@ -1,0 +1,94 @@
+{
+  "stand": "Entwurf, Stand November 2026",
+  "grundlagen": [
+    {
+      "title": "Erfahrung wird zu Wissen",
+      "text": "Peers haben eine psychische Krise, eine Erkrankung oder eine belastende Lebenssituation selbst erlebt. Dieses Erfahrungswissen ist der Kern ihrer Arbeit."
+    },
+    {
+      "title": "Ausbildung macht es nutzbar",
+      "text": "In einer Peer-Ausbildung lernst du, deine Geschichte reflektiert einzusetzen, Grenzen zu wahren und andere auf Augenhöhe zu begleiten."
+    },
+    {
+      "title": "Klare Rolle neben Fachpersonen",
+      "text": "Peers ersetzen keine Behandlung. Sie ergänzen Fachpersonen und arbeiten heute in Kliniken, ambulanten Diensten, Beratungsstellen und digitalen Angeboten."
+    }
+  ],
+  "ausbildungen": [
+    {
+      "title": "Peer-Qualifikation EX-IN",
+      "provider": "Verein EX-IN Schweiz, in Zusammenarbeit mit Pro Mente Sana",
+      "region": "Deutschschweiz",
+      "bereich": "Psychische Gesundheit",
+      "aufbau": "Einstieg über den Kurs «Recovery Fundamente», danach die Peer-Qualifikation mit 7 Modulen à 3 Tage und einem Praktikum von mindestens 120 Stunden.",
+      "abschluss": "Zertifikat EX-IN (Experienced Involvement), im deutschsprachigen Raum die etablierte Qualifikation für Peer-Arbeit in der Psychiatrie.",
+      "hinweis": "Aufbau gemäss Evaluation 2017, aktuelle Daten beim Anbieter prüfen.",
+      "url": "https://www.ex-in-schweiz.ch",
+      "link": "ex-in-schweiz.ch"
+    },
+    {
+      "title": "EX-IN für Angehörige",
+      "provider": "Vereinigung Angehöriger psychisch Kranker (VASK) Bern",
+      "region": "Bern",
+      "bereich": "Angehörige",
+      "aufbau": "Jahreskurs nach dem Hamburger Modell «EX-IN für Angehörige».",
+      "abschluss": "EX-IN-Zertifikat, befähigt zur Arbeit als Angehörigenbegleiter:in.",
+      "hinweis": "Kosten laut BAG-Eintrag 2022: CHF 6'500.",
+      "url": "https://www.berufsberatung.ch/de/aus-weiterbildungen/vereinigung-angehoeriger-psychisch-kranker-vask-bern/angehoerigenbegleitung-ex",
+      "link": "berufsberatung.ch"
+    },
+    {
+      "title": "Certificat de pair·e praticien·ne en santé mentale",
+      "provider": "HETSL Lausanne, gemeinsam mit CORAASP, Pro Mente Sana, Re-Pairs und La Source",
+      "region": "Romandie",
+      "bereich": "Psychische Gesundheit",
+      "aufbau": "Vorstufe «Les chemins du rétablissement», danach das berufsbegleitende Zertifikat mit Evaluationen und Praktikum.",
+      "abschluss": "Certificat de pair·e praticien·ne en santé mentale (HETSL).",
+      "hinweis": "Erste Durchführung 2013, Reglement für die Durchführung 2025/26.",
+      "url": "https://www.hetsl.ch/fileadmin/user_upload/formation_continue/reglements/Reglement_PPSM_2025.pdf",
+      "link": "hetsl.ch (Reglement)"
+    }
+  ],
+  "luecken": "Für die italienischsprachige Schweiz, den Suchtbereich und körperliche Erkrankungen haben wir bisher keine eigenständige Peer-Ausbildung gefunden. Hinweise nehmen wir gerne entgegen.",
+  "links": [
+    {
+      "title": "Peer-Arbeit in psychiatrischen Angeboten",
+      "text": "Berner Fachhochschule: Wo Peer-Arbeit heute steht, stationär und ambulant.",
+      "url": "https://www.bfh.ch/de/aktuell/storys/peer-arbeit-psychiatrische-angebote/"
+    },
+    {
+      "title": "Ambulante psychiatrische Pflege und aufsuchende Peer-Arbeit (APPeer)",
+      "text": "Forschungsprojekt der Berner Fachhochschule.",
+      "url": "https://www.bfh.ch/wirtschaft/de/forschung/forschungsprojekte/2023-326-204-755/"
+    },
+    {
+      "title": "Evaluation der Weiterbildung für Recovery-Begleiter:innen",
+      "text": "Kalaidos Fachhochschule: Was Absolvent:innen nach der Weiterbildung erleben.",
+      "url": "https://kalaidos-fh.ch/en-GB/Forschung/Fachbereich-Gesundheit/Projekte/Evaluation-Weiterbildung"
+    },
+    {
+      "title": "Leitfaden «Arbeit mit Peers im Suchtbereich»",
+      "text": "Infodrog: Grundlagen für die Peer-Arbeit in der Suchthilfe.",
+      "url": "https://www.infodrog.ch/files/content/refbases/50-13455_leitfaden_peerarbeit.pdf"
+    },
+    {
+      "title": "Pair-aidance en Suisse romande",
+      "text": "Präsentation von Re-Pairs am Mitgliederanlass des Netzwerks Psychische Gesundheit Schweiz.",
+      "url": "https://npg-rsp.ch/fileadmin/npg-rsp/Mitgliederanlass/2024/S2_5._Mitgliederanlass_NPG_24_Pair_aidance_Suisse_Romande_re-pairs.pdf"
+    }
+  ],
+  "mitrestful": [
+    {
+      "title": "Im Peer-Pool mitwirken",
+      "text": "Für Organisationen wie Patientenorganisationen, Spitäler oder IV-Stellen bauen wir Pools mit erfahrenen Peers auf. Ausgebildete Peers sind dabei besonders gefragt."
+    },
+    {
+      "title": "Digital begleiten",
+      "text": "Auf der restful-Plattform begleitest du Menschen im eigenen Tempo per Chat, mit einer Fachperson im Hintergrund, die bei Fragen und in Krisen erreichbar ist."
+    },
+    {
+      "title": "Vorbereitet in die Rolle",
+      "text": "Wir bereiten Peers auf das jeweilige Angebot vor und begleiten sie: Rollen, Abgrenzung, Umgang mit Krisen und Datenschutz."
+    }
+  ]
+}

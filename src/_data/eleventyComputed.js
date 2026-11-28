@@ -15,6 +15,7 @@ export default {
   initiatives: from("initiatives"),
   loesungen: from("loesungen"),
   nutzen: from("nutzen"),
+  peers: from("peers"),
   plattform: from("plattform"),
   team: from("team"),
   testimonial: from("testimonial"),
