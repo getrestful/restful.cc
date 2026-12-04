@@ -772,3 +772,9 @@ dd,.kpi small{hyphens:auto}
 .edu-links span{font-size:14.5px;color:var(--ink-soft)}
 .research.research-3{grid-template-columns:repeat(3,1fr)}
 @media(max-width:960px){.edu-grid,.research.research-3{grid-template-columns:1fr}.edu-links{grid-template-columns:1fr}}
+
+/* Co-Branding im schlanken Header (Prototyp) */
+.cobrand{display:flex;align-items:center;gap:12px;margin-right:auto;margin-left:16px}
+.cobrand-x{color:var(--ink-soft);font-size:18px}
+.cobrand img{height:45px;width:auto}
+@media (max-width:640px){.cobrand{margin-left:8px;gap:8px}.cobrand img{height:40px}}

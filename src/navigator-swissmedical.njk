@@ -1,0 +1,14 @@
+---
+layout: layout.njk
+pagination: { data: langs, size: 1, alias: lang, addAllPagesToCollections: true }
+permalink: "{{ '/navigator/swissmedical/' | l(lang) }}"
+dePath: /navigator/swissmedical/
+cobrand: swissmedical
+title: "Navigator: Unterstützung finden · restful"
+description: "In zwei Schritten zu Anlaufstellen in der Schweiz: Austausch mit Menschen mit ähnlicher Erfahrung, Beratung, Informationen und Entlastung im Alltag."
+noindex: true
+noContact: true
+minimalHeader: "Navigator"
+---
+{#- Prototyp: Co-Branding mit Swiss Medical Network, nicht verlinkt #}
+{% include "navigator-body.njk" %}

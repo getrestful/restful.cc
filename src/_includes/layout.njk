@@ -98,6 +98,9 @@
 <header class="site">
   <div class="wrap nav">
     <a class="logo" href="{{ '/' | l }}"><img src="/images/logo.svg" alt="{{ 'restful, zur Startseite' | t }}" width="129" height="38"></a>
+    {%- if cobrand and cobrands[cobrand] %}{% set cb = cobrands[cobrand] %}
+    <span class="cobrand"><span class="cobrand-x" aria-hidden="true">×</span><img src="{{ cb.mark }}" alt="" width="36" height="45"><span class="sr-only">{{ "in Zusammenarbeit mit {name}" | t({name: cb.name}) }}</span></span>
+    {%- endif %}
     <div class="nav-end">
       <span class="nav-label">{{ minimalHeader | t }}</span>
       {{ langSwitch("lang-min") }}
