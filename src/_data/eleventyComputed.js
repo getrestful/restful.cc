@@ -14,6 +14,7 @@ export default {
   faq: from("faq"),
   initiatives: from("initiatives"),
   loesungen: from("loesungen"),
+  navigator: from("navigator"),
   nutzen: from("nutzen"),
   peers: from("peers"),
   plattform: from("plattform"),

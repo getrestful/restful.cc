@@ -1,0 +1,1909 @@
+{
+  "topics": [
+    {
+      "key": "krebs",
+      "label": "Cancer",
+      "hint": "tous les types de cancer, aussi après le traitement"
+    },
+    {
+      "key": "herz",
+      "label": "Cœur, circulation & AVC",
+      "hint": "maladie cardiaque, hypertension, AVC"
+    },
+    {
+      "key": "lunge",
+      "label": "Poumons & voies respiratoires",
+      "hint": "asthme, BPCO, apnée du sommeil"
+    },
+    {
+      "key": "diabetes",
+      "label": "Diabète & surpoids",
+      "hint": "diabète de type 1 et 2, obésité"
+    },
+    {
+      "key": "rheuma",
+      "label": "Rhumatismes, dos & articulations",
+      "hint": "arthrose, arthrite, spondylarthrite ankylosante"
+    },
+    {
+      "key": "neuro",
+      "label": "Neurologie",
+      "hint": "SEP, Parkinson, épilepsie, lésion cérébrale"
+    },
+    {
+      "key": "demenz",
+      "label": "Démence & troubles de la mémoire",
+      "hint": "Alzheimer et autres formes de démence"
+    },
+    {
+      "key": "psyche",
+      "label": "Santé mentale",
+      "hint": "dépression, anxiété, épuisement"
+    },
+    {
+      "key": "sucht",
+      "label": "Addiction & dépendance",
+      "hint": "alcool, médicaments, autres substances"
+    },
+    {
+      "key": "selten",
+      "label": "Maladie rare",
+      "hint": "par exemple la mucoviscidose"
+    },
+    {
+      "key": "verdauung",
+      "label": "Intestins, reins & digestion",
+      "hint": "Crohn, colite, maladie cœliaque, maladie rénale"
+    },
+    {
+      "key": "haut",
+      "label": "Peau & allergies",
+      "hint": "psoriasis, dermatite atopique, allergies"
+    },
+    {
+      "key": "behinderung",
+      "label": "Handicap",
+      "hint": "physique, cognitif ou cérébral"
+    },
+    {
+      "key": "familie",
+      "label": "Enfant & famille",
+      "hint": "enfant malade, naissance prématurée, deuil, famille monoparentale"
+    },
+    {
+      "key": "longcovid",
+      "label": "Covid long",
+      "hint": "symptômes persistants après le Covid"
+    },
+    {
+      "key": "andere",
+      "label": "Je ne sais pas encore",
+      "hint": "ou une autre maladie"
+    }
+  ],
+  "roles": [
+    {
+      "key": "selbst",
+      "label": "Pour moi",
+      "hint": "Je suis moi-même concerné·e"
+    },
+    {
+      "key": "angehoerige",
+      "label": "Pour un·e proche",
+      "hint": "J’accompagne ou je soigne quelqu’un"
+    }
+  ],
+  "needs": [
+    {
+      "key": "austausch",
+      "icon": "chat",
+      "label": "Parler à quelqu’un qui connaît",
+      "hint": "des personnes avec une expérience similaire",
+      "match": [
+        "austausch"
+      ],
+      "title": "Des personnes qui <i>comprennent</i> ce que tu vis"
+    },
+    {
+      "key": "beratung",
+      "icon": "users",
+      "label": "Conseils et informations",
+      "hint": "des spécialistes qui écoutent et orientent",
+      "match": [
+        "beratung",
+        "info"
+      ],
+      "title": "Conseils <i>et informations</i>"
+    },
+    {
+      "key": "geld",
+      "icon": "coins",
+      "label": "Argent, travail et assurances",
+      "hint": "AI, caisse maladie, place de travail",
+      "match": [
+        "geld"
+      ],
+      "title": "Argent, travail <i>et assurances</i>"
+    },
+    {
+      "key": "alltag",
+      "icon": "home",
+      "label": "Plus de force au quotidien",
+      "hint": "répit, aide à domicile, cours",
+      "match": [
+        "alltag",
+        "aktiv"
+      ],
+      "title": "Plus de force <i>au quotidien</i>"
+    }
+  ],
+  "types": {
+    "peer": "Échange entre pairs",
+    "gruppe": "Entraide & groupes",
+    "beratung": "Conseil",
+    "info": "Information",
+    "kurs": "Cours & entraînement",
+    "alltag": "Répit",
+    "recht": "Droit & finances"
+  },
+  "offers": [
+    {
+      "id": "selbsthilfe",
+      "name": "Groupe d’entraide près de chez toi",
+      "org": "Info-Entraide Suisse",
+      "desc": "Dans les groupes d’entraide, des personnes aux expériences similaires se retrouvent, sur place ou en ligne. La recherche montre des groupes sur presque tous les thèmes dans ta région.",
+      "url": "https://www.selbsthilfeschweiz.ch/shch/de/selbsthilfeangebote/suche.html",
+      "topics": [
+        "alle"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "gruppe",
+      "formats": [
+        "sur place",
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "action": "Chercher un groupe"
+    },
+    {
+      "id": "spo",
+      "name": "Conseil indépendant aux patient·es",
+      "org": "OSP Organisation suisse des patients",
+      "desc": "Si tu veux participer aux décisions sur ton traitement ou si tu as des questions sur tes droits, des factures ou une erreur médicale. Le premier conseil par téléphone est gratuit.",
+      "url": "https://www.spo.ch/angebot/beratung",
+      "topics": [
+        "alle"
+      ],
+      "needs": [
+        "beratung",
+        "geld"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone",
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "action": "Réserver un conseil"
+    },
+    {
+      "id": "proinfirmis",
+      "name": "Conseil social",
+      "org": "Pro Infirmis",
+      "desc": "Conseil pour les personnes en situation de handicap ou atteintes d’une maladie chronique et leurs proches : finances, assurances sociales, logement et travail, dans chaque canton.",
+      "url": "https://www.proinfirmis.ch/",
+      "topics": [
+        "alle",
+        "behinderung"
+      ],
+      "needs": [
+        "geld",
+        "beratung",
+        "alltag"
+      ],
+      "type": "beratung",
+      "formats": [
+        "sur place",
+        "téléphone"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "prosenectute",
+      "name": "Conseil dès 60 ans",
+      "org": "Pro Senectute",
+      "desc": "Pour les personnes de 60 ans et plus et leurs proches : conseil sur les finances, la santé, le logement et la prévoyance dans ta région.",
+      "url": "https://www.prosenectute.ch/de/dienstleistungen/beratung.html",
+      "topics": [
+        "alle"
+      ],
+      "needs": [
+        "beratung",
+        "geld",
+        "alltag"
+      ],
+      "type": "beratung",
+      "formats": [
+        "sur place",
+        "téléphone"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.3
+    },
+    {
+      "id": "iv",
+      "name": "Garder son emploi : le soutien de l’AI",
+      "org": "Assurance-invalidité (AI)",
+      "desc": "L’AI ne verse pas seulement des rentes, elle aide surtout à rester dans la vie professionnelle ou à y revenir. Plus tu t’annonces tôt, plus les possibilités sont grandes.",
+      "url": "https://www.ahv-iv.ch/fr/Sozialversicherungen/Invalidenversicherung-IV/Eingliederungsmassnahmen",
+      "topics": [
+        "alle"
+      ],
+      "needs": [
+        "geld"
+      ],
+      "type": "recht",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst"
+      ],
+      "action": "En savoir plus sur l’AI"
+    },
+    {
+      "id": "praemien",
+      "name": "Demander une réduction de primes",
+      "org": "Offices cantonaux",
+      "desc": "Si la prime d’assurance maladie est lourde à porter : selon ton revenu, tu as droit à une réduction. Tu trouves ici l’office compétent de ton canton.",
+      "url": "https://www.ahv-iv.ch/fr/Kontakte/Kantonale-Stellen-zur-Pr%C3%A4mienverbilligung",
+      "topics": [
+        "alle"
+      ],
+      "needs": [
+        "geld"
+      ],
+      "type": "recht",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "action": "Trouver l’office"
+    },
+    {
+      "id": "inclusion",
+      "name": "Conseil juridique en cas de handicap",
+      "org": "Inclusion Handicap",
+      "desc": "Conseil juridique sur les assurances sociales et l’égalité pour les personnes en situation de handicap, par exemple pour des questions liées à l’AI.",
+      "url": "https://www.inclusion-handicap.ch/de/beratung/rechtsberatung",
+      "topics": [
+        "alle",
+        "behinderung"
+      ],
+      "needs": [
+        "geld"
+      ],
+      "type": "recht",
+      "formats": [
+        "téléphone",
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.2
+    },
+    {
+      "id": "evivo",
+      "name": "Programme Evivo : actif·ve avec une maladie chronique",
+      "org": "Réseau Evivo",
+      "desc": "En petit groupe, tu apprends avec d’autres personnes concernées à gérer tes symptômes, la fatigue et tes émotions et à te fixer des objectifs atteignables.",
+      "url": "https://evivo.ch/trainings.php?hl=de",
+      "topics": [
+        "alle"
+      ],
+      "needs": [
+        "aktiv",
+        "austausch"
+      ],
+      "type": "kurs",
+      "formats": [
+        "sur place",
+        "en ligne"
+      ],
+      "roles": [
+        "selbst"
+      ],
+      "action": "Voir les cours"
+    },
+    {
+      "id": "spitex",
+      "name": "Soins et aide à domicile",
+      "org": "Spitex Suisse",
+      "desc": "Soins et soutien à domicile. Sur prescription médicale, la caisse maladie prend en charge une partie des coûts. Spitex Suisse t’aide à trouver le service de ta commune.",
+      "url": "https://www.spitex.ch/fr",
+      "topics": [
+        "alle"
+      ],
+      "needs": [
+        "alltag"
+      ],
+      "type": "alltag",
+      "formats": [
+        "à domicile"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "entlastungsdienst",
+      "name": "Une pause pour les proches aidant·es",
+      "org": "Service de relève Suisse",
+      "desc": "Des personnes d’accompagnement viennent à domicile pour que tu aies du temps pour toi en tant que proche aidant·e. Pour les enfants, les adultes et les personnes âgées.",
+      "url": "https://www.entlastungsdienst.ch/angebot",
+      "topics": [
+        "alle"
+      ],
+      "needs": [
+        "alltag"
+      ],
+      "type": "alltag",
+      "formats": [
+        "à domicile"
+      ],
+      "roles": [
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "geliko",
+      "name": "Les ligues de santé en un coup d’œil",
+      "org": "GELIKO",
+      "desc": "Pour de nombreuses maladies chroniques, il existe une ligue ou une organisation de patient·es qui propose conseils, cours et informations. Tu les trouves ici.",
+      "url": "https://www.geliko.ch/",
+      "topics": [
+        "alle"
+      ],
+      "needs": [
+        "info",
+        "beratung"
+      ],
+      "type": "info",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.4,
+      "action": "Voir les ligues"
+    },
+    {
+      "id": "palliative",
+      "name": "Quand une maladie n’est plus guérissable",
+      "org": "palliative.ch",
+      "desc": "Informations et adresses sur les soins palliatifs : comment soulager la douleur, qui accompagne et quelles offres existent dans ta région.",
+      "url": "https://www.palliative.ch/fr/",
+      "topics": [
+        "alle"
+      ],
+      "needs": [
+        "info",
+        "beratung"
+      ],
+      "type": "info",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.6
+    },
+    {
+      "id": "krebs-peer",
+      "name": "Plateforme de pairs de la Ligue contre le cancer",
+      "org": "Ligue suisse contre le cancer",
+      "desc": "Échange avec des personnes qui ont elles-mêmes eu un cancer ou accompagné un·e proche. Tu es mis·e en lien avec quelqu’un qui a vécu une expérience similaire.",
+      "url": "https://peerplattform.krebsliga.ch/",
+      "topics": [
+        "krebs"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "peer",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "partner": true,
+      "action": "Vers la plateforme"
+    },
+    {
+      "id": "krebsinfo",
+      "name": "Ligne InfoCancer : questions sur le cancer",
+      "org": "Ligue suisse contre le cancer",
+      "desc": "Des spécialistes répondent à tes questions sur le cancer, le traitement et le quotidien, par téléphone, e-mail, chat ou WhatsApp, de 10 h à 18 h.",
+      "url": "https://www.krebsliga.ch/beratung-unterstuetzung/krebsinfo/",
+      "topics": [
+        "krebs"
+      ],
+      "needs": [
+        "info",
+        "beratung"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone",
+        "chat"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "phone": "0800 11 88 11"
+    },
+    {
+      "id": "krebsliga-regional",
+      "name": "Conseil auprès de ta ligue cantonale contre le cancer",
+      "org": "Ligues cantonales contre le cancer",
+      "desc": "Conseil personnel dans ta région, aussi sur les finances, le travail et les assurances, pour les personnes concernées et leurs proches.",
+      "url": "https://www.krebsliga.ch/beratung-unterstuetzung/regionale-krebsligen/",
+      "topics": [
+        "krebs"
+      ],
+      "needs": [
+        "beratung",
+        "geld",
+        "alltag"
+      ],
+      "type": "beratung",
+      "formats": [
+        "sur place",
+        "téléphone"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "psychoonko",
+      "name": "Soutien psycho-oncologique",
+      "org": "Ligue suisse contre le cancer",
+      "desc": "Quand la maladie pèse sur le moral : des spécialistes en psycho-oncologie t’accompagnent, toi et tes proches.",
+      "url": "https://www.krebsliga.ch/beratung-unterstuetzung/psychoonkologische-unterstuetzung/",
+      "topics": [
+        "krebs"
+      ],
+      "needs": [
+        "beratung"
+      ],
+      "type": "beratung",
+      "formats": [
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "krebsforum",
+      "name": "Forum cancer",
+      "org": "Ligue suisse contre le cancer",
+      "desc": "Forum en ligne de la Ligue contre le cancer : poser des questions, lire et partager des expériences, quand cela te convient.",
+      "url": "https://www.krebsforum.ch/",
+      "topics": [
+        "krebs"
+      ],
+      "needs": [
+        "austausch",
+        "info"
+      ],
+      "type": "peer",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.3
+    },
+    {
+      "id": "krebs-angehoerige",
+      "name": "Pour les proches de personnes atteintes d’un cancer",
+      "org": "Ligue suisse contre le cancer",
+      "desc": "Informations et soutien quand une personne de ton entourage est atteinte d’un cancer, aussi sur la manière d’impliquer les enfants.",
+      "url": "https://www.krebsliga.ch/beratung-unterstuetzung/fuer-angehoerige/",
+      "topics": [
+        "krebs"
+      ],
+      "needs": [
+        "info",
+        "alltag"
+      ],
+      "type": "info",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "kinderkrebs",
+      "name": "Cancer de l’enfant en Suisse",
+      "org": "Cancer de l’enfant en Suisse",
+      "desc": "Informations et soutien pour les familles d’un enfant atteint d’un cancer.",
+      "url": "https://www.kinderkrebs-schweiz.ch/fr",
+      "topics": [
+        "krebs",
+        "familie"
+      ],
+      "needs": [
+        "info",
+        "beratung"
+      ],
+      "type": "info",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "angehoerige"
+      ],
+      "prio": -0.2
+    },
+    {
+      "id": "herz-peer",
+      "name": "Plateforme de pairs de la Fondation suisse de cardiologie",
+      "org": "Fondation suisse de cardiologie",
+      "desc": "Des personnes qui vivent avec une maladie cardiaque ou ont eu un AVC partagent leur histoire et sont disponibles pour échanger.",
+      "url": "https://peer.swissheart.ch/",
+      "topics": [
+        "herz"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "peer",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "action": "Trouver un pair"
+    },
+    {
+      "id": "herzgruppen",
+      "name": "Groupes de maintenance cardiaque : actifs ensemble",
+      "org": "Fondation suisse de cardiologie",
+      "desc": "Activité physique régulière en groupe pour les personnes atteintes d’une maladie cardiaque, dans de nombreux lieux en Suisse.",
+      "url": "https://swissheart.ch/wissen-support/unser-herzgruppen-angebot",
+      "topics": [
+        "herz"
+      ],
+      "needs": [
+        "aktiv",
+        "austausch"
+      ],
+      "type": "kurs",
+      "formats": [
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "herzstiftung",
+      "name": "Savoir sur le cœur et l’AVC",
+      "org": "Fondation suisse de cardiologie",
+      "desc": "Informations claires sur les maladies cardiovasculaires et l’AVC, le traitement, la prévention et le quotidien.",
+      "url": "https://swissheart.ch/",
+      "topics": [
+        "herz"
+      ],
+      "needs": [
+        "info"
+      ],
+      "type": "info",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "fragile-helpline",
+      "name": "Helpline en cas de lésion cérébrale",
+      "org": "FRAGILE Suisse",
+      "desc": "Conseil pour les personnes atteintes d’une lésion cérébrale, par exemple après un AVC ou un accident, et pour leurs proches.",
+      "url": "https://www.fragile.ch/hilfe/helpline/",
+      "topics": [
+        "herz",
+        "neuro"
+      ],
+      "needs": [
+        "beratung",
+        "info"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "phone": "0800 256 256"
+    },
+    {
+      "id": "fragile-peer",
+      "name": "Conseil par les pairs en cas de lésion cérébrale",
+      "org": "FRAGILE Suisse",
+      "desc": "Des personnes qui ont elles-mêmes vécu une lésion cérébrale conseillent d’autres personnes concernées.",
+      "url": "https://www.fragile.ch/hilfe/peer-beratung/",
+      "topics": [
+        "herz",
+        "neuro"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "peer",
+      "formats": [
+        "téléphone",
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "lungenliga",
+      "name": "Conseil en cas de maladie pulmonaire",
+      "org": "Ligue pulmonaire",
+      "desc": "Conseil, cours et aide au quotidien en cas d’asthme, de BPCO, d’apnée du sommeil et d’autres maladies pulmonaires, dans ta région.",
+      "url": "https://www.lungenliga.ch/",
+      "topics": [
+        "lunge"
+      ],
+      "needs": [
+        "beratung",
+        "aktiv",
+        "info",
+        "alltag"
+      ],
+      "type": "beratung",
+      "formats": [
+        "sur place",
+        "téléphone"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "diabetes-beratung",
+      "name": "Conseil personnel en diabète",
+      "org": "diabètesuisse",
+      "desc": "Des spécialistes te conseillent sur l’alimentation, l’activité physique et le quotidien avec le diabète, dans ta région.",
+      "url": "https://www.diabetesschweiz.ch/betroffene-und-angehoerige/persoenliche-beratung",
+      "topics": [
+        "diabetes"
+      ],
+      "needs": [
+        "beratung",
+        "info",
+        "aktiv"
+      ],
+      "type": "beratung",
+      "formats": [
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "adipositas",
+      "name": "Alliance suisse obésité",
+      "org": "Alliance suisse obésité",
+      "desc": "Informations et contact pour les personnes atteintes d’obésité et leurs proches.",
+      "url": "https://www.allianzadipositasschweiz.ch/",
+      "topics": [
+        "diabetes"
+      ],
+      "needs": [
+        "info",
+        "austausch"
+      ],
+      "type": "info",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.3
+    },
+    {
+      "id": "rheuma-beratung",
+      "name": "Conseil de la Ligue contre le rhumatisme",
+      "org": "Ligue suisse contre le rhumatisme",
+      "desc": "Conseil sur les rhumatismes, la douleur, les moyens auxiliaires et les assurances sociales, pour les personnes concernées et leurs proches.",
+      "url": "https://www.rheumaliga.ch/beratung-unterstuetzung/beratung.html",
+      "topics": [
+        "rheuma"
+      ],
+      "needs": [
+        "beratung",
+        "geld",
+        "info"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone",
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "rheuma-peer",
+      "name": "Par et pour les personnes concernées",
+      "org": "Ligue suisse contre le rhumatisme",
+      "desc": "Groupes d’entraide et offres où les personnes atteintes de rhumatismes échangent entre elles.",
+      "url": "https://www.rheumaliga.ch/beratung-unterstuetzung/betroffene-fuer-betroffene.html",
+      "topics": [
+        "rheuma"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "gruppe",
+      "formats": [
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "rheuma-kurse",
+      "name": "Cours de mouvement près de chez toi",
+      "org": "Ligue suisse contre le rhumatisme",
+      "desc": "Cours et ateliers qui t’aident à rester mobile et à gérer la douleur.",
+      "url": "https://portal.rheumaliga.ch/Kurse-Events/Kurse-Workshops/",
+      "topics": [
+        "rheuma"
+      ],
+      "needs": [
+        "aktiv"
+      ],
+      "type": "kurs",
+      "formats": [
+        "sur place"
+      ],
+      "roles": [
+        "selbst"
+      ]
+    },
+    {
+      "id": "svmb",
+      "name": "Spondylarthrite ankylosante : groupes de thérapie et conseil",
+      "org": "Société suisse de la spondylarthrite ankylosante (SSSA)",
+      "desc": "Mouvement en groupes de thérapie dans toute la Suisse, conseil et échange avec d’autres personnes concernées.",
+      "url": "https://www.bechterew.ch/",
+      "topics": [
+        "rheuma"
+      ],
+      "needs": [
+        "aktiv",
+        "austausch",
+        "beratung"
+      ],
+      "type": "gruppe",
+      "formats": [
+        "sur place",
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "partner": true,
+      "prio": -0.2
+    },
+    {
+      "id": "rheumafit",
+      "name": "rheumaFIT : l’app pour la spondylarthrite ankylosante",
+      "org": "Société suisse de la spondylarthrite ankylosante (SSSA)",
+      "desc": "Entraînement, journal, connaissances et coaching dans une app, pour que le mouvement au quotidien devienne plus facile.",
+      "url": "https://rheumafit.ch/",
+      "topics": [
+        "rheuma"
+      ],
+      "needs": [
+        "aktiv",
+        "info"
+      ],
+      "type": "kurs",
+      "formats": [
+        "app"
+      ],
+      "roles": [
+        "selbst"
+      ],
+      "prio": -0.3,
+      "action": "Vers l’app"
+    },
+    {
+      "id": "ms-infoline",
+      "name": "Infoline SEP",
+      "org": "Société suisse de la sclérose en plaques",
+      "desc": "Des spécialistes conseillent avec compétence, de manière neutre et gratuite, surtout après un nouveau diagnostic de sclérose en plaques.",
+      "url": "https://www.multiplesklerose.ch/de/unsere-angebote/ms-infoline/",
+      "topics": [
+        "neuro"
+      ],
+      "needs": [
+        "beratung",
+        "info"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "phone": "0844 674 636"
+    },
+    {
+      "id": "ms-peer",
+      "name": "Soutien par les pairs en cas de SEP",
+      "org": "Société suisse de la sclérose en plaques",
+      "desc": "Des personnes atteintes de SEP partagent leurs expériences avec d’autres personnes concernées.",
+      "url": "https://www.multiplesklerose.ch/de/unsere-angebote/peer-support/",
+      "topics": [
+        "neuro"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "peer",
+      "formats": [
+        "téléphone",
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "parkinfon",
+      "name": "Parkinfon : questions à des neurologues",
+      "org": "Parkinson Suisse",
+      "desc": "Des neurologues expérimenté·es répondent gratuitement à tes questions sur Parkinson, chaque mercredi de 17 h à 19 h (en allemand).",
+      "url": "https://www.parkinson.ch/rat-holen/parkinfon",
+      "topics": [
+        "neuro"
+      ],
+      "needs": [
+        "info"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "phone": "0800 80 30 20"
+    },
+    {
+      "id": "parkinson-beratung",
+      "name": "Conseil personnel en cas de Parkinson",
+      "org": "Parkinson Suisse",
+      "desc": "Conseil sur la vie avec Parkinson, le travail et les assurances, pour les personnes concernées et leurs proches.",
+      "url": "https://www.parkinson.ch/rat-holen/persoenliche-beratung",
+      "topics": [
+        "neuro"
+      ],
+      "needs": [
+        "beratung",
+        "geld",
+        "alltag"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone",
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.1
+    },
+    {
+      "id": "epi",
+      "name": "Conseil en cas d’épilepsie",
+      "org": "Epi-Suisse",
+      "desc": "Conseil et informations sur l’épilepsie, pour les personnes concernées et leurs proches.",
+      "url": "https://epi-suisse.ch/fr/",
+      "topics": [
+        "neuro"
+      ],
+      "needs": [
+        "beratung",
+        "info"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.2
+    },
+    {
+      "id": "demenzmiteinander",
+      "name": "demenz:miteinander",
+      "org": "Demenzworld",
+      "desc": "Échange entre proches de personnes atteintes de démence : tu es mis·e en lien avec quelqu’un qui connaît une situation similaire (en allemand).",
+      "url": "https://demenzworld.com/demenzmiteinander/",
+      "topics": [
+        "demenz"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "peer",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "angehoerige"
+      ],
+      "partner": true,
+      "action": "Échanger maintenant"
+    },
+    {
+      "id": "alzheimer-telefon",
+      "name": "Téléphone Alzheimer",
+      "org": "Alzheimer Suisse",
+      "desc": "Des spécialistes conseillent par téléphone les personnes atteintes de démence et leurs proches, sur le diagnostic, le quotidien et le répit.",
+      "url": "https://www.alzheimer-schweiz.ch/de/startseite",
+      "topics": [
+        "demenz"
+      ],
+      "needs": [
+        "beratung",
+        "info",
+        "alltag"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "phone": "058 058 80 00"
+    },
+    {
+      "id": "pms",
+      "name": "Ligne de conseil Pro Mente Sana",
+      "org": "Pro Mente Sana",
+      "desc": "Conseil psychosocial et juridique en cas de souffrance psychique, pour les personnes concernées et leurs proches.",
+      "url": "https://promentesana.ch/angebote/beratung/beratung-fuer-betroffene-nahestehende",
+      "topics": [
+        "psyche"
+      ],
+      "needs": [
+        "beratung",
+        "info",
+        "geld"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone",
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "phone": "0848 800 858"
+    },
+    {
+      "id": "fsp",
+      "name": "Trouver un·e psychologue ou psychothérapeute",
+      "org": "FSP Fédération Suisse des Psychologues",
+      "desc": "Auprès de la fédération professionnelle, tu trouves des spécialistes en psychothérapie près de chez toi.",
+      "url": "https://www.psychologie.ch/fr",
+      "topics": [
+        "psyche"
+      ],
+      "needs": [
+        "beratung"
+      ],
+      "type": "beratung",
+      "formats": [
+        "sur place",
+        "en ligne"
+      ],
+      "roles": [
+        "selbst"
+      ],
+      "prio": -0.2
+    },
+    {
+      "id": "vask",
+      "name": "Association des proches de personnes atteintes de troubles psychiques",
+      "org": "VASK Suisse",
+      "desc": "Échange, conseil et cours pour les proches de personnes atteintes d’une maladie psychique, dans ta région.",
+      "url": "https://www.vask.ch/fr/",
+      "topics": [
+        "psyche"
+      ],
+      "needs": [
+        "austausch",
+        "beratung"
+      ],
+      "type": "gruppe",
+      "formats": [
+        "sur place"
+      ],
+      "roles": [
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "standbyyou",
+      "name": "Stand by You",
+      "org": "Stand by You Suisse",
+      "desc": "Réseau et informations pour les proches de personnes atteintes d’une maladie psychique.",
+      "url": "https://stand-by-you.ch/",
+      "topics": [
+        "psyche"
+      ],
+      "needs": [
+        "info",
+        "austausch"
+      ],
+      "type": "info",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "angehoerige"
+      ],
+      "prio": -0.2
+    },
+    {
+      "id": "ensa",
+      "name": "ensa : premiers secours en santé mentale",
+      "org": "ensa",
+      "desc": "Dans un cours, tu apprends à aborder et à soutenir une personne qui a des problèmes psychiques.",
+      "url": "https://ensa.swiss/fr/",
+      "topics": [
+        "psyche",
+        "sucht"
+      ],
+      "needs": [
+        "aktiv",
+        "info"
+      ],
+      "type": "kurs",
+      "formats": [
+        "sur place",
+        "en ligne"
+      ],
+      "roles": [
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "wiegehts",
+      "name": "Comment vas-tu ?",
+      "org": "Campagne «Comment vas-tu?»",
+      "desc": "Informations et conseils pour parler de santé mentale, avec toi-même et avec les autres.",
+      "url": "https://www.wie-gehts-dir.ch/",
+      "topics": [
+        "psyche"
+      ],
+      "needs": [
+        "info"
+      ],
+      "type": "info",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.2
+    },
+    {
+      "id": "safezone",
+      "name": "Conseil en ligne en matière d’addiction",
+      "org": "SafeZone.ch",
+      "desc": "Des spécialistes te conseillent en ligne, anonymement et gratuitement, que tu sois toi-même concerné·e ou que tu t’inquiètes pour quelqu’un.",
+      "url": "https://www.safezone.ch/fr/",
+      "topics": [
+        "sucht"
+      ],
+      "needs": [
+        "beratung",
+        "info"
+      ],
+      "type": "beratung",
+      "formats": [
+        "en ligne",
+        "chat"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "suchtschweiz",
+      "name": "Trouver de l’aide en cas d’addiction",
+      "org": "Addiction Suisse",
+      "desc": "Informations sur l’alcool, les médicaments et d’autres dépendances, et adresses de services de consultation.",
+      "url": "https://www.suchtschweiz.ch/hilfe/",
+      "topics": [
+        "sucht"
+      ],
+      "needs": [
+        "info",
+        "beratung"
+      ],
+      "type": "info",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "aa",
+      "name": "Alcooliques Anonymes",
+      "org": "Alcooliques Anonymes Suisse",
+      "desc": "Des personnes partagent leurs expériences pour devenir et rester sobres. Réunions dans toute la Suisse et en ligne.",
+      "url": "https://www.anonyme-alkoholiker.ch/",
+      "topics": [
+        "sucht"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "gruppe",
+      "formats": [
+        "sur place",
+        "en ligne"
+      ],
+      "roles": [
+        "selbst"
+      ]
+    },
+    {
+      "id": "mucoconnect",
+      "name": "MucoConnect en cas de mucoviscidose",
+      "org": "Cystische Fibrose Schweiz (mucoviscidose)",
+      "desc": "Pour les personnes atteintes de mucoviscidose et leurs proches : échange individuel avec quelqu’un qui connaît la situation, organisé par Cystische Fibrose Schweiz.",
+      "url": "https://cf.getrestful.ch/",
+      "topics": [
+        "selten"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "peer",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "partner": true,
+      "action": "Vers MucoConnect"
+    },
+    {
+      "id": "cfs",
+      "name": "Conseil social en cas de mucoviscidose",
+      "org": "Cystische Fibrose Schweiz (mucoviscidose)",
+      "desc": "Conseil social personnel pour les personnes concernées et leurs proches, aussi sur les finances et les assurances.",
+      "url": "https://cystischefibroseschweiz.ch/unterstuetzung-und-angebote/sozialberatung/",
+      "topics": [
+        "selten"
+      ],
+      "needs": [
+        "beratung",
+        "geld"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone",
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.2
+    },
+    {
+      "id": "proraris",
+      "name": "ProRaris : Alliance Maladies Rares",
+      "org": "ProRaris",
+      "desc": "Informations, contact avec des organisations de patient·es et conseil quand la situation liée à une maladie rare est complexe.",
+      "url": "https://www.proraris.ch/de/hilfe-suchen/beratung-fuer-komplexe-einzelfaelle-261/",
+      "topics": [
+        "selten"
+      ],
+      "needs": [
+        "beratung",
+        "info",
+        "austausch"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone",
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "cc-coaching",
+      "name": "Coaching téléphonique en cas de Crohn et colite",
+      "org": "Crohn Colite Suisse",
+      "desc": "Conseil par téléphone sur le quotidien avec une maladie inflammatoire chronique de l’intestin.",
+      "url": "https://crohn-colitis.ch/beratung/telefonisches-coaching/",
+      "topics": [
+        "verdauung"
+      ],
+      "needs": [
+        "beratung",
+        "info"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "cc-gruppen",
+      "name": "Groupes régionaux Crohn Colite",
+      "org": "Crohn Colite Suisse",
+      "desc": "Rencontres avec d’autres personnes concernées dans ta région.",
+      "url": "https://crohn-colitis.ch/ueber-uns/gruppen/",
+      "topics": [
+        "verdauung"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "gruppe",
+      "formats": [
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "cc-recht",
+      "name": "Conseil juridique et en assurances sociales",
+      "org": "Crohn Colite Suisse",
+      "desc": "Conseil sur le travail, les assurances et les droits en cas de maladie de Crohn et de colite ulcéreuse.",
+      "url": "https://crohn-colitis.ch/beratung/rechts-und-sozialversicherungsberatung/",
+      "topics": [
+        "verdauung"
+      ],
+      "needs": [
+        "geld"
+      ],
+      "type": "recht",
+      "formats": [
+        "téléphone"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "zoeliakie",
+      "name": "IG Zöliakie",
+      "org": "IG Zöliakie der deutschen Schweiz",
+      "desc": "Informations et conseils sur la maladie cœliaque et l’alimentation sans gluten (en allemand).",
+      "url": "https://www.zoeliakie.ch/de/startseite.html",
+      "topics": [
+        "verdauung"
+      ],
+      "needs": [
+        "info",
+        "aktiv"
+      ],
+      "type": "info",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.3
+    },
+    {
+      "id": "vnps",
+      "name": "Association suisse des patients insuffisants rénaux",
+      "org": "ASIR (VNPS)",
+      "desc": "Échange et informations pour les personnes atteintes d’une maladie rénale, sous dialyse ou après une transplantation.",
+      "url": "https://nierenpatienten.ch/vnps/",
+      "topics": [
+        "verdauung"
+      ],
+      "needs": [
+        "austausch",
+        "info"
+      ],
+      "type": "gruppe",
+      "formats": [
+        "sur place",
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.1
+    },
+    {
+      "id": "spvg",
+      "name": "Psoriasis et vitiligo Suisse",
+      "org": "Société suisse du psoriasis et du vitiligo",
+      "desc": "Informations et échange pour les personnes atteintes de psoriasis ou de vitiligo.",
+      "url": "https://www.spvg.ch/fr/",
+      "topics": [
+        "haut"
+      ],
+      "needs": [
+        "info",
+        "austausch"
+      ],
+      "type": "info",
+      "formats": [
+        "en ligne",
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "aha",
+      "name": "aha ! Centre d’Allergie Suisse",
+      "org": "aha ! Centre d’Allergie Suisse",
+      "desc": "Conseil et informations sur les allergies, la dermatite atopique et l’asthme.",
+      "url": "https://www.aha.ch/allergiezentrum-schweiz/home",
+      "topics": [
+        "haut",
+        "lunge"
+      ],
+      "needs": [
+        "info",
+        "beratung"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone",
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.1
+    },
+    {
+      "id": "procap",
+      "name": "Conseil juridique de Procap",
+      "org": "Procap",
+      "desc": "Conseil sur les assurances sociales comme l’AI et les prestations complémentaires pour les personnes en situation de handicap et leurs proches.",
+      "url": "https://www.procap.ch/angebote/beratung-information/rechtsberatung/",
+      "topics": [
+        "behinderung"
+      ],
+      "needs": [
+        "geld",
+        "beratung"
+      ],
+      "type": "recht",
+      "formats": [
+        "téléphone",
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "cerebral",
+      "name": "Fondation Cerebral",
+      "org": "Fondation Cerebral",
+      "desc": "Soutien aux personnes atteintes d’un handicap moteur cérébral et à leurs familles.",
+      "url": "https://www.cerebral.ch/fr/",
+      "topics": [
+        "behinderung",
+        "familie"
+      ],
+      "needs": [
+        "alltag",
+        "beratung",
+        "austausch"
+      ],
+      "type": "beratung",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "partner": true,
+      "prio": -0.1
+    },
+    {
+      "id": "insieme",
+      "name": "insieme",
+      "org": "insieme Suisse",
+      "desc": "Pour les personnes avec un handicap mental et leurs familles : conseil, loisirs et échange.",
+      "url": "https://insieme.ch/",
+      "topics": [
+        "behinderung"
+      ],
+      "needs": [
+        "austausch",
+        "alltag",
+        "beratung"
+      ],
+      "type": "gruppe",
+      "formats": [
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "prio": -0.2
+    },
+    {
+      "id": "restful-families",
+      "name": "restful families",
+      "org": "restful families",
+      "desc": "Échange avec des parents qui savent exactement ce que l’on ressent : en ligne et quand cela te convient.",
+      "url": "https://www.getrestful.ch/",
+      "topics": [
+        "familie"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "peer",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "partner": true,
+      "action": "Échanger maintenant"
+    },
+    {
+      "id": "fruehchen",
+      "name": "Accompagnement par les pairs pour les parents de prématurés",
+      "org": "Frühchen & Neokinder Schweiz",
+      "desc": "Des parents qui ont eux-mêmes eu un enfant né prématurément ou malade accompagnent d’autres familles, à l’hôpital ou en ligne.",
+      "url": "https://www.fruehchenschweiz.ch/",
+      "topics": [
+        "familie"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "peer",
+      "formats": [
+        "sur place",
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "partner": true
+    },
+    {
+      "id": "sgve",
+      "name": "En cas de perte d’un enfant ou de maladie grave",
+      "org": "Communauté suisse des parents endeuillés (SGVE)",
+      "desc": "Savoir expérientiel de parents qui ont perdu un enfant ou qui craignent pour lui, et soutien par les pairs en construction.",
+      "url": "https://sgve.ch/",
+      "topics": [
+        "familie"
+      ],
+      "needs": [
+        "austausch",
+        "info"
+      ],
+      "type": "peer",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "angehoerige"
+      ],
+      "partner": true
+    },
+    {
+      "id": "svamv",
+      "name": "SVAMV : pairs pour les familles monoparentales",
+      "org": "Fédération suisse des familles monoparentales",
+      "desc": "Des mères et des pères seuls s’entraident.",
+      "url": "https://svamv.ch/thema/svamvpeer/",
+      "topics": [
+        "familie"
+      ],
+      "needs": [
+        "austausch"
+      ],
+      "type": "peer",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ],
+      "partner": true,
+      "prio": -0.2
+    },
+    {
+      "id": "elternnotruf",
+      "name": "Elternnotruf",
+      "org": "Elternnotruf",
+      "desc": "Jour et nuit pour les parents et personnes de référence quand la situation familiale devient difficile : par téléphone, chat ou e-mail (en allemand).",
+      "url": "https://www.elternnotruf.ch/",
+      "topics": [
+        "familie"
+      ],
+      "needs": [
+        "beratung",
+        "krise"
+      ],
+      "type": "beratung",
+      "formats": [
+        "téléphone",
+        "chat"
+      ],
+      "roles": [
+        "angehoerige"
+      ],
+      "phone": "0848 35 45 55"
+    },
+    {
+      "id": "mvb",
+      "name": "Consultation parents-enfants",
+      "org": "SF BFK",
+      "desc": "Conseil sur le développement, l’alimentation et le sommeil pour les parents d’enfants jusqu’à 5 ans, dans ta commune. Avec le code postal, tu trouves le service le plus proche.",
+      "url": "https://www.sf-bfk.ch/de/infos-fuer-eltern/",
+      "topics": [
+        "familie"
+      ],
+      "needs": [
+        "beratung",
+        "info"
+      ],
+      "type": "beratung",
+      "formats": [
+        "sur place",
+        "téléphone"
+      ],
+      "roles": [
+        "angehoerige"
+      ],
+      "partner": true,
+      "prio": -0.1
+    },
+    {
+      "id": "longcovid",
+      "name": "Long Covid Suisse",
+      "org": "Long Covid Schweiz",
+      "desc": "Association de personnes concernées : informations, mise en réseau et échange sur le Covid long.",
+      "url": "https://www.long-covid-info.ch/",
+      "topics": [
+        "longcovid"
+      ],
+      "needs": [
+        "info",
+        "austausch"
+      ],
+      "type": "info",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "altea",
+      "name": "Altea : réseau Long Covid",
+      "org": "Altea",
+      "desc": "Forum d’échange entre personnes concernées, répertoire de spécialistes et guide, aussi sur les assurances sociales.",
+      "url": "https://altea-network.com/fr/",
+      "topics": [
+        "longcovid"
+      ],
+      "needs": [
+        "austausch",
+        "info",
+        "geld"
+      ],
+      "type": "peer",
+      "formats": [
+        "en ligne"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "ps-bewegung",
+      "name": "Activité physique et sport dès 60 ans",
+      "org": "Pro Senectute",
+      "desc": "Cours et groupes pour les personnes de 60 ans et plus qui veulent rester en mouvement, dans ta région.",
+      "url": "https://www.prosenectute.ch/de/dienstleistungen/freizeit/bewegung-und-sport.html",
+      "topics": [
+        "alle"
+      ],
+      "needs": [
+        "aktiv"
+      ],
+      "type": "kurs",
+      "formats": [
+        "sur place"
+      ],
+      "roles": [
+        "selbst"
+      ],
+      "prio": -0.3
+    },
+    {
+      "id": "alz-angehoerige",
+      "name": "Groupes de proches en cas de démence",
+      "org": "Alzheimer Suisse",
+      "desc": "Dans tous les cantons, des proches se retrouvent régulièrement pour échanger informations et expériences sur la vie avec la démence.",
+      "url": "https://www.alzheimer-schweiz.ch/de/angebote/beitrag/angehoerigen-gruppen-hilfe-zur-selbsthilfe",
+      "topics": [
+        "demenz"
+      ],
+      "needs": [
+        "austausch",
+        "aktiv"
+      ],
+      "type": "gruppe",
+      "formats": [
+        "sur place"
+      ],
+      "roles": [
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "alz-aktiv",
+      "name": "Activités de groupe pour les personnes atteintes de démence",
+      "org": "Alzheimer Suisse",
+      "desc": "De l’entraînement de la mémoire au yoga en passant par les randonnées : rester actif·ve ensemble.",
+      "url": "https://www.alzheimer-schweiz.ch/de/angebote/beitrag/gruppenaktivitaeten-fuer-menschen-mit-demenz",
+      "topics": [
+        "demenz"
+      ],
+      "needs": [
+        "aktiv",
+        "austausch"
+      ],
+      "type": "kurs",
+      "formats": [
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    },
+    {
+      "id": "alz-angebote",
+      "name": "Répit et offres en cas de démence",
+      "org": "Alzheimer Suisse",
+      "desc": "Répit, vacances accompagnées et offres près de chez toi, pour les personnes atteintes de démence et leurs proches.",
+      "url": "https://www.alzheimer-schweiz.ch/de/angebote",
+      "topics": [
+        "demenz"
+      ],
+      "needs": [
+        "alltag",
+        "info"
+      ],
+      "type": "alltag",
+      "formats": [
+        "sur place"
+      ],
+      "roles": [
+        "selbst",
+        "angehoerige"
+      ]
+    }
+  ],
+  "crisis": [
+    {
+      "id": "144",
+      "name": "Urgences 144",
+      "desc": "En cas d’urgence médicale.",
+      "phone": "144",
+      "url": "tel:144"
+    },
+    {
+      "id": "143",
+      "name": "La Main Tendue 143",
+      "desc": "Une oreille attentive jour et nuit, anonyme, par téléphone, chat ou e-mail.",
+      "phone": "143",
+      "url": "https://www.143.ch/"
+    },
+    {
+      "id": "147",
+      "name": "Pro Juventute 147",
+      "desc": "Pour les enfants et les jeunes : conseil par téléphone, chat ou e-mail, jour et nuit.",
+      "phone": "147",
+      "url": "https://www.147.ch/"
+    }
+  ],
+  "related": {
+    "austausch": [
+      "beratung"
+    ],
+    "beratung": [
+      "austausch"
+    ],
+    "geld": [
+      "beratung"
+    ],
+    "alltag": [
+      "beratung",
+      "austausch"
+    ]
+  },
+  "groups": [
+    {
+      "key": "koerper",
+      "label": "Une maladie physique",
+      "hint": "cancer, cœur, poumons, diabète, rhumatismes",
+      "topics": [
+        "krebs",
+        "herz",
+        "lunge",
+        "diabetes",
+        "rheuma"
+      ]
+    },
+    {
+      "key": "kopf",
+      "label": "Nerfs, mémoire ou psychisme",
+      "hint": "neurologie, démence, santé mentale, addiction",
+      "topics": [
+        "neuro",
+        "demenz",
+        "psyche",
+        "sucht"
+      ]
+    },
+    {
+      "key": "familie",
+      "label": "Enfant, famille ou handicap",
+      "hint": "enfant malade, naissance prématurée, deuil, handicap",
+      "topics": [
+        "familie",
+        "behinderung"
+      ]
+    },
+    {
+      "key": "weitere",
+      "label": "Autre chose",
+      "hint": "autres maladies ou pas encore clair",
+      "topics": [
+        "verdauung",
+        "haut",
+        "selten",
+        "longcovid",
+        "andere"
+      ]
+    }
+  ],
+  "crisisNeed": {
+    "key": "krise",
+    "title": "De l’aide, <i>tout de suite</i>",
+    "label": "Je ne vais vraiment pas bien en ce moment"
+  },
+  "aliases": {
+    "info": "beratung",
+    "aktiv": "alltag"
+  }
+}

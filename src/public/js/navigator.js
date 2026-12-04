@@ -4,6 +4,8 @@
   const dataEl = document.getElementById('wn-data');
   if (!root || !dataEl) return;
   const D = JSON.parse(dataEl.textContent);
+  const uiEl = document.getElementById('wn-ui');
+  const UI = uiEl ? JSON.parse(uiEl.textContent) : {};
   const byKey = list => Object.fromEntries(list.map(x => [x.key, x]));
   const TOPICS = byKey(D.topics), NEEDS = byKey(D.needs), ROLES = byKey(D.roles), GROUPS = byKey(D.groups);
   const groupOf = t => D.groups.find(g => g.topics.includes(t));
@@ -61,45 +63,45 @@
 
   const card = ({ o, related }) => `
     <article class="wn-card">
-      <div class="wn-tags"><span class="wn-type">${esc(D.types[o.type] || '')}</span>${o.partner ? '<span class="wn-partner">Partner von restful</span>' : ''}${related ? '<span class="wn-rel">Könnte auch passen</span>' : ''}</div>
+      <div class="wn-tags"><span class="wn-type">${esc(D.types[o.type] || '')}</span>${o.partner ? `<span class="wn-partner">${esc(UI.partner)}</span>` : ''}${related ? `<span class="wn-rel">${esc(UI.related)}</span>` : ''}</div>
       <h3>${esc(o.name)}</h3>
       <p class="wn-org">${esc(o.org)}</p>
       <p class="wn-desc">${esc(o.desc)}</p>
       <p class="wn-formats">${o.formats.map(esc).join(' · ')}</p>
       <div class="wn-cta">
-        <a class="btn btn-dark" href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.action || 'Zum Angebot')} <span aria-hidden="true">↗</span><span class="sr-only"> (öffnet in neuem Fenster)</span></a>
-        ${o.phone ? `<a class="wn-tel" href="${tel(o.phone)}">Anrufen: ${esc(o.phone)}</a>` : ''}
+        <a class="btn btn-dark" href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.action || UI.open)} <span aria-hidden="true">↗</span><span class="sr-only">${esc(UI.newWindow)}</span></a>
+        ${o.phone ? `<a class="wn-tel" href="${tel(o.phone)}">${esc(UI.call)} ${esc(o.phone)}</a>` : ''}
       </div>
     </article>`;
   const row = ({ o, related }) => `
     <a class="wn-row" href="${esc(o.url)}" target="_blank" rel="noopener">
-      <span class="wn-row-txt"><b>${esc(o.name)}</b><span>${esc(o.org)}${o.phone ? ' · ' + esc(o.phone) : ''}${related ? ' · könnte auch passen' : ''}</span><small>${esc(o.desc)}</small></span>
-      <span class="wn-row-go" aria-hidden="true">↗</span><span class="sr-only"> (öffnet in neuem Fenster)</span>
+      <span class="wn-row-txt"><b>${esc(o.name)}</b><span>${esc(o.org)}${o.phone ? ' · ' + esc(o.phone) : ''}${related ? ' · ' + esc(UI.relatedInline) : ''}</span><small>${esc(o.desc)}</small></span>
+      <span class="wn-row-go" aria-hidden="true">↗</span><span class="sr-only">${esc(UI.newWindow)}</span>
     </a>`;
   const crisisCard = c => `
     <article class="wn-card wn-card-krise">
       <h3>${esc(c.name)}</h3>
       <p class="wn-desc">${esc(c.desc)}</p>
-      <div class="wn-cta"><a class="btn btn-dark" href="tel:${esc(c.phone)}">Anrufen: ${esc(c.phone)}</a>${c.url.startsWith('http') ? `<a class="wn-tel" href="${esc(c.url)}" target="_blank" rel="noopener">Chat und Mail ↗</a>` : ''}</div>
+      <div class="wn-cta"><a class="btn btn-dark" href="tel:${esc(c.phone)}">${esc(UI.call)} ${esc(c.phone)}</a>${c.url.startsWith('http') ? `<a class="wn-tel" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(UI.chatMail)} ↗</a>` : ''}</div>
     </article>`;
 
   const result = () => {
     const krise = state.bedarf === 'krise';
     const need = krise ? D.crisisNeed : NEEDS[state.bedarf];
-    root.querySelector('[data-summary]').textContent = TOPICS[state.thema].label + ' · ' + ROLES[state.fuer].label.toLowerCase() + ' · ' + need.label;
+    root.querySelector('[data-summary]').textContent = TOPICS[state.thema].label + ' · ' + (l => l.charAt(0).toLowerCase() + l.slice(1))(ROLES[state.fuer].label) + ' · ' + need.label;
     root.querySelector('[data-result-title]').innerHTML = need.title;
     const sub = root.querySelector('[data-result-sub]');
     const primary = root.querySelector('[data-primary]');
     const moreWrap = root.querySelector('[data-more-wrap]');
     const crisisBox = root.querySelector('[data-crisis]');
     if (krise) {
-      sub.textContent = 'Du musst das nicht allein tragen. Hier erreichst du sofort jemanden, auch nachts und am Wochenende.';
+      sub.textContent = UI.subCrisis;
       const extra = D.offers.filter(o => o.needs.includes('krise') && o.roles.includes(state.fuer) && o.topics.includes(state.thema));
       primary.innerHTML = D.crisis.map(crisisCard).join('') + extra.map(o => card({ o })).join('');
       moreWrap.hidden = true; crisisBox.hidden = true;
     } else {
       const list = rank();
-      sub.textContent = 'Alle Angebote sind freiwillig. Du entscheidest, was du davon nutzen möchtest, und kannst jederzeit zurück.';
+      sub.textContent = UI.sub;
       primary.innerHTML = list.slice(0, 3).map(card).join('');
       root.querySelector('[data-more]').innerHTML = list.slice(3).map(row).join('');
       moreWrap.hidden = list.length <= 3; crisisBox.hidden = false;

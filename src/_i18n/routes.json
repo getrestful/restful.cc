@@ -7,5 +7,6 @@
   "/loesungen/commelia/": { "fr": "/fr/solutions/commelia/", "en": "/en/solutions/commelia/" },
   "/loesungen/patientenpfade/": { "fr": "/fr/solutions/parcours-patients/", "en": "/en/solutions/patient-pathways/" },
   "/datenschutzerklaerung/": { "fr": "/fr/protection-des-donnees/", "en": "/en/privacy-policy/" },
-  "/fuer/": { "fr": "/fr/pour/", "en": "/en/for/" }
+  "/fuer/": { "fr": "/fr/pour/", "en": "/en/for/" },
+  "/navigator/": { "fr": "/fr/navigateur/", "en": "/en/navigator/" }
 }

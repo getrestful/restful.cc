@@ -98,7 +98,10 @@
 <header class="site">
   <div class="wrap nav">
     <a class="logo" href="{{ '/' | l }}"><img src="/images/logo.svg" alt="{{ 'restful, zur Startseite' | t }}" width="129" height="38"></a>
-    <span class="nav-label">{{ minimalHeader | t }}</span>
+    <div class="nav-end">
+      <span class="nav-label">{{ minimalHeader | t }}</span>
+      {{ langSwitch("lang-min") }}
+    </div>
   </div>
 </header>
 {%- else %}
