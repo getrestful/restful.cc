@@ -778,3 +778,6 @@ dd,.kpi small{hyphens:auto}
 .cobrand-x{color:var(--ink-soft);font-size:18px}
 .cobrand img{height:45px;width:auto}
 @media (max-width:640px){.cobrand{margin-left:8px;gap:8px}.cobrand img{height:40px}}
+.edu-sub{font-size:clamp(24px,2.4vw,30px);margin-top:56px}
+.edu-sub i{font-style:italic;color:var(--terra)}
+.edu-links.edu-links-tight{margin-top:20px}

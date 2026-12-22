@@ -1,5 +1,5 @@
 {
-  "stand": "Entwurf, Stand November 2026",
+  "stand": "Entwurf, Stand Dezember 2026",
   "grundlagen": [
     {
       "title": "Erfahrung wird zu Wissen",
@@ -27,6 +27,17 @@
       "link": "ex-in-schweiz.ch"
     },
     {
+      "title": "EX-IN Genesungsbegleitung",
+      "provider": "EX-IN Netzwerk Gesundheit (Netzwerk Gesundheit Schweiz AG)",
+      "region": "Bern und Zürich",
+      "bereich": "Psychische Gesundheit",
+      "aufbau": "Weiterbildung zur EX-IN Genesungsbegleiter:in nach dem europaweiten EX-IN-Programm. Vor der Aufnahme besuchst du einen Informationsanlass.",
+      "abschluss": "Weiterbildungs-Zertifikat «Experienced Involvement» für die Arbeit in psychosozialen Angeboten.",
+      "hinweis": "Kursdaten und Infoanlässe laufend auf der Website des Anbieters.",
+      "url": "https://ex-in-netzwerkgesundheit.ch/",
+      "link": "ex-in-netzwerkgesundheit.ch"
+    },
+    {
       "title": "EX-IN für Angehörige",
       "provider": "Vereinigung Angehöriger psychisch Kranker (VASK) Bern",
       "region": "Bern",
@@ -34,8 +45,8 @@
       "aufbau": "Jahreskurs nach dem Hamburger Modell «EX-IN für Angehörige».",
       "abschluss": "EX-IN-Zertifikat, befähigt zur Arbeit als Angehörigenbegleiter:in.",
       "hinweis": "Kosten laut BAG-Eintrag 2022: CHF 6'500.",
-      "url": "https://www.berufsberatung.ch/de/aus-weiterbildungen/vereinigung-angehoeriger-psychisch-kranker-vask-bern/angehoerigenbegleitung-ex",
-      "link": "berufsberatung.ch"
+      "url": "https://angehoerigen-begleitung.ch/weiterbildung",
+      "link": "angehoerigen-begleitung.ch"
     },
     {
       "title": "Certificat de pair·e praticien·ne en santé mentale",
@@ -47,10 +58,26 @@
       "hinweis": "Erste Durchführung 2013, Reglement für die Durchführung 2025/26.",
       "url": "https://www.hetsl.ch/fileadmin/user_upload/formation_continue/reglements/Reglement_PPSM_2025.pdf",
       "link": "hetsl.ch (Reglement)"
+    },
+    {
+      "title": "myPeer Coach",
+      "provider": "Verein myPeer, Langenthal",
+      "region": "Deutschschweiz (Langenthal, Olten)",
+      "bereich": "Körper, Psyche, Sucht",
+      "aufbau": "9 Kurstage à 8 Stunden über rund sechs Monate, dazu etwa 50 Stunden Selbststudium, Lerntagebuch und Lerncoaching in Übungsgruppen. Voraussetzung: mindestens zwei Jahre eigene Betroffenheit.",
+      "abschluss": "Zertifizierte Ausbildung zum myPeer Coach, mit Eintrag auf der Suchplattform von myPeer.",
+      "hinweis": "Verkürzte Ausbildung (4 Tage) für bereits ausgebildete Coaches möglich.",
+      "url": "https://www.mypeer.ch/kurse/coaches-lehrgaenge/",
+      "link": "mypeer.ch"
     }
   ],
-  "luecken": "Für die italienischsprachige Schweiz, den Suchtbereich und körperliche Erkrankungen haben wir bisher keine eigenständige Peer-Ausbildung gefunden. Hinweise nehmen wir gerne entgegen.",
+  "luecken": "Für die italienischsprachige Schweiz haben wir bisher keine eigenständige Peer-Ausbildung gefunden. Die meisten Ausbildungen richten sich an Menschen mit psychischer Krisenerfahrung und ihre Angehörigen. myPeer ist eines der wenigen Angebote, das auch körperliche Erkrankungen, Behinderung und Sucht abdeckt. Hinweise nehmen wir gerne entgegen.",
   "links": [
+    {
+      "title": "Dachverband Peerarbeit Schweiz",
+      "text": "Netzwerk der Peer-Arbeit in der Schweiz: Leitfaden zur Anstellung von Peers, Positionspapier und Fachartikel zum Herunterladen.",
+      "url": "https://peer-dachverband.org/linksdownload"
+    },
     {
       "title": "Peer-Arbeit in psychiatrischen Angeboten",
       "text": "Berner Fachhochschule: Wo Peer-Arbeit heute steht, stationär und ambulant.",
@@ -89,6 +116,32 @@
     {
       "title": "Vorbereitet in die Rolle",
       "text": "Wir bereiten Peers auf das jeweilige Angebot vor und begleiten sie: Rollen, Abgrenzung, Umgang mit Krisen und Datenschutz."
+    }
+  ],
+  "dachverband": {
+    "name": "Dachverband Peerarbeit Schweiz",
+    "url": "https://peer-dachverband.org/"
+  },
+  "weitere": [
+    {
+      "title": "Recovery College",
+      "text": "Kurse und Workshops, in denen Fachpersonen und Menschen mit Krisenerfahrung gemeinsam unterrichten. In Bern, Zürich, der Ostschweiz, St. Gallen und Schaffhausen.",
+      "url": "https://www.recoverycollegebern.ch/"
+    },
+    {
+      "title": "Recovery Wege entdecken",
+      "text": "Seminar von Pro Mente Sana zur Stärkung von Resilienz und Selbstmanagement, geleitet im Tandem von einer Fachperson und einer Person mit eigener Krankheitserfahrung.",
+      "url": "https://promentesana.ch/selbstbestimmt-genesen/angebote-zur-genesung/recovery-wege-entdecken"
+    },
+    {
+      "title": "Intentional Peer Support (IPS)",
+      "text": "International verbreitetes Training, wie Peers Beziehungen auf Augenhöhe aufbauen. Grundlage ist das Buch von Shery Mead.",
+      "url": "https://www.intentionalpeersupport.org/"
+    },
+    {
+      "title": "Netzwerk Gesundheit Schweiz",
+      "text": "Peer-Büro für die ambulante Peer-Arbeit und interne Akademie mit Lehrgang-Modulen, Betreuung und Supervision.",
+      "url": "https://www.netzwerkgesundheit.ch/"
     }
   ]
 }

@@ -41,7 +41,7 @@ noindex: true
   <div class="wrap">
     <p class="kicker">Übersicht</p>
     <h2 id="ausbildungen-titel">Peer-Ausbildungen <i>in der Schweiz</i></h2>
-    <p class="lead">Eine Recherche von restful im Auftrag des Dachverbands Peer-Arbeit Schweiz. Angaben zu Daten, Kosten und Aufbau ändern sich, bitte jeweils beim Anbieter prüfen.</p>
+    <p class="lead">Eine Recherche von restful für den <a href="{{ pe.dachverband.url }}" target="_blank" rel="noopener">{{ pe.dachverband.name }}</a>. Angaben zu Daten, Kosten und Aufbau ändern sich, bitte jeweils beim Anbieter prüfen.</p>
     <div class="edu-grid">
       {%- for a in pe.ausbildungen %}
       <article class="edu">
@@ -55,6 +55,12 @@ noindex: true
         <p class="edu-note">{{ a.hinweis }}</p>
         <a class="ev-link" href="{{ a.url }}" target="_blank" rel="noopener">{{ a.link }} ↗<span class="sr-only"> (öffnet in neuem Fenster)</span></a>
       </article>
+      {%- endfor %}
+    </div>
+    <h3 class="edu-sub">Weitere Bildungsangebote <i>für Peers</i></h3>
+    <div class="edu-links edu-links-tight">
+      {%- for w in pe.weitere %}
+      <a href="{{ w.url }}" target="_blank" rel="noopener"><b>{{ w.title }}</b><span>{{ w.text }}</span><span class="sr-only"> (öffnet in neuem Fenster)</span></a>
       {%- endfor %}
     </div>
     <p class="edu-gap">{{ pe.luecken }}</p>
