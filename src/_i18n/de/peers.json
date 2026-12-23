@@ -1,77 +1,270 @@
 {
   "stand": "Entwurf, Stand Dezember 2026",
+  "dachverband": {
+    "name": "Dachverband Peerarbeit Schweiz",
+    "url": "https://peer-dachverband.org/"
+  },
+  "quelle": "Die Arbeitsgruppe Ausbildung hat zehn Institutionen befragt, restful hat die Antworten für das 1. Forum für Peerarbeit im Mai 2026 ausgewertet.",
   "grundlagen": [
     {
-      "title": "Erfahrung wird zu Wissen",
-      "text": "Peers haben eine psychische Krise, eine Erkrankung oder eine belastende Lebenssituation selbst erlebt. Dieses Erfahrungswissen ist der Kern ihrer Arbeit."
+      "title": "Eigene Erfahrung, reflektiert",
+      "text": "Fast alle Ausbildungen setzen voraus, dass du die Situation selbst erlebt hast, als betroffene oder angehörige Person. Wichtig ist, dass du deine Geschichte einordnen kannst."
     },
     {
-      "title": "Ausbildung macht es nutzbar",
-      "text": "In einer Peer-Ausbildung lernst du, deine Geschichte reflektiert einzusetzen, Grenzen zu wahren und andere auf Augenhöhe zu begleiten."
+      "title": "Stabilität",
+      "text": "Viele Anbieter verlangen eine stabile Lebenssituation und Abstand zur akuten Krise, etwa einen erprobten Krisenplan oder bei Sucht eine längere Phase der Abstinenz."
     },
     {
-      "title": "Klare Rolle neben Fachpersonen",
-      "text": "Peers ersetzen keine Behandlung. Sie ergänzen Fachpersonen und arbeiten heute in Kliniken, ambulanten Diensten, Beratungsstellen und digitalen Angeboten."
+      "title": "Rollenklarheit",
+      "text": "Peers wissen, wo ihre Rolle endet: Peer-Arbeit ist keine Therapie. Du lernst, Grenzen zu halten und an Fachpersonen weiterzuverweisen."
+    },
+    {
+      "title": "Freude am Austausch",
+      "text": "Gelernt wird vor allem im Gespräch, in Gruppen und in Rollenspielen. Die Bereitschaft, über dich zu sprechen und dich auf andere einzulassen, gehört dazu."
+    }
+  ],
+  "typen": [
+    {
+      "key": "lehrgang",
+      "title": "Lehrgänge",
+      "sub": "mit festen Klassen, Praktikum und Abschluss"
+    },
+    {
+      "key": "praxis",
+      "title": "Ausbildung im Job",
+      "sub": "angestellt lernen, eng begleitet"
+    },
+    {
+      "key": "pool",
+      "title": "Peer-Pools",
+      "sub": "Auswahl im Gespräch, Schulungen nach Bedarf"
     }
   ],
   "ausbildungen": [
     {
-      "title": "Peer-Qualifikation EX-IN",
-      "provider": "Verein EX-IN Schweiz, in Zusammenarbeit mit Pro Mente Sana",
-      "region": "Deutschschweiz",
-      "bereich": "Psychische Gesundheit",
-      "aufbau": "Einstieg über den Kurs «Recovery Fundamente», danach die Peer-Qualifikation mit 7 Modulen à 3 Tage und einem Praktikum von mindestens 120 Stunden.",
-      "abschluss": "Zertifikat EX-IN (Experienced Involvement), im deutschsprachigen Raum die etablierte Qualifikation für Peer-Arbeit in der Psychiatrie.",
-      "hinweis": "Aufbau gemäss Evaluation 2017, aktuelle Daten beim Anbieter prüfen.",
-      "url": "https://www.ex-in-schweiz.ch",
+      "typ": "lehrgang",
+      "title": "EX-IN Genesungsbegleitung",
+      "provider": "EX-IN Schweiz",
+      "region": "Bern, schweizweit",
+      "bereich": "Psychiatrie",
+      "umfang": "ca. 800 Stunden: 13 Module à 3 Tage, 190 Stunden Praktikum, rund 300 Stunden Selbststudium, Lerngruppen und Supervision",
+      "kosten": "CHF 5'800 (Normalpreis dank Drittmitteln, Vollkosten CHF 14'000)",
+      "abschluss": "Zertifikat von EX-IN Schweiz",
+      "hinweis": "Ein Lehrgang alle eineinhalb Jahre, höchstens 20 Plätze, Warteliste.",
+      "url": "https://www.ex-in-schweiz.ch/",
       "link": "ex-in-schweiz.ch"
     },
     {
+      "typ": "lehrgang",
       "title": "EX-IN Genesungsbegleitung",
       "provider": "EX-IN Netzwerk Gesundheit (Netzwerk Gesundheit Schweiz AG)",
       "region": "Bern und Zürich",
-      "bereich": "Psychische Gesundheit",
-      "aufbau": "Weiterbildung zur EX-IN Genesungsbegleiter:in nach dem europaweiten EX-IN-Programm. Vor der Aufnahme besuchst du einen Informationsanlass.",
-      "abschluss": "Weiterbildungs-Zertifikat «Experienced Involvement» für die Arbeit in psychosozialen Angeboten.",
-      "hinweis": "Kursdaten und Infoanlässe laufend auf der Website des Anbieters.",
+      "bereich": "Psychiatrie",
+      "umfang": "ca. 650 Stunden: 12 Module à 19 Stunden, Praktikum und rund 300 Stunden Selbststudium",
+      "kosten": "CHF 7'300",
+      "abschluss": "Eigenes Zertifikat «Experienced Involvement», Re-Zertifizierung alle 3 Jahre",
+      "hinweis": "Rund 40 bis 46 Abschlüsse pro Jahr. Vor der Aufnahme besuchst du einen Infoanlass.",
       "url": "https://ex-in-netzwerkgesundheit.ch/",
       "link": "ex-in-netzwerkgesundheit.ch"
     },
     {
+      "typ": "lehrgang",
       "title": "EX-IN für Angehörige",
-      "provider": "Vereinigung Angehöriger psychisch Kranker (VASK) Bern",
+      "provider": "VASK Bern",
       "region": "Bern",
       "bereich": "Angehörige",
-      "aufbau": "Jahreskurs nach dem Hamburger Modell «EX-IN für Angehörige».",
-      "abschluss": "EX-IN-Zertifikat, befähigt zur Arbeit als Angehörigenbegleiter:in.",
-      "hinweis": "Kosten laut BAG-Eintrag 2022: CHF 6'500.",
+      "umfang": "ca. 300 Stunden: 240 Kursstunden, 65 Stunden Praktikum, Portfolio und Praktikumsbericht",
+      "kosten": "CHF 6'500",
+      "abschluss": "In Anlehnung an EX-IN Deutschland und das Hamburger Modell",
+      "hinweis": "Bis 20 Plätze. Aufnahme über Bewerbung, Infoveranstaltung und Gespräch.",
       "url": "https://angehoerigen-begleitung.ch/weiterbildung",
       "link": "angehoerigen-begleitung.ch"
     },
     {
+      "typ": "lehrgang",
       "title": "Certificat de pair·e praticien·ne en santé mentale",
-      "provider": "HETSL Lausanne, gemeinsam mit CORAASP, Pro Mente Sana, Re-Pairs und La Source",
+      "provider": "HETSL Lausanne",
       "region": "Romandie",
-      "bereich": "Psychische Gesundheit",
-      "aufbau": "Vorstufe «Les chemins du rétablissement», danach das berufsbegleitende Zertifikat mit Evaluationen und Praktikum.",
-      "abschluss": "Certificat de pair·e praticien·ne en santé mentale (HETSL).",
-      "hinweis": "Erste Durchführung 2013, Reglement für die Durchführung 2025/26.",
+      "bereich": "Psyche, Sucht, Neurodivergenz",
+      "umfang": "mind. 410 Stunden: 17 Tage in 8 Modulen, dann 7 Tage und 150 Stunden Praktikum, schriftliche Arbeiten",
+      "kosten": "CHF 7'500",
+      "abschluss": "Hochschulzertifikat der HETSL",
+      "hinweis": "20 Plätze pro Jahr. Keine Vorbildung nötig, Aufnahme mit Dossier und Interview.",
       "url": "https://www.hetsl.ch/fileadmin/user_upload/formation_continue/reglements/Reglement_PPSM_2025.pdf",
       "link": "hetsl.ch (Reglement)"
     },
     {
+      "typ": "lehrgang",
       "title": "myPeer Coach",
-      "provider": "Verein myPeer, Langenthal",
+      "provider": "Verein myPeer",
       "region": "Deutschschweiz (Langenthal, Olten)",
-      "bereich": "Körper, Psyche, Sucht",
-      "aufbau": "9 Kurstage à 8 Stunden über rund sechs Monate, dazu etwa 50 Stunden Selbststudium, Lerntagebuch und Lerncoaching in Übungsgruppen. Voraussetzung: mindestens zwei Jahre eigene Betroffenheit.",
-      "abschluss": "Zertifizierte Ausbildung zum myPeer Coach, mit Eintrag auf der Suchplattform von myPeer.",
-      "hinweis": "Verkürzte Ausbildung (4 Tage) für bereits ausgebildete Coaches möglich.",
+      "bereich": "Chronisch krank, Behinderung",
+      "umfang": "ca. 130 Stunden: 9 Kurstage (63 Stunden), Selbststudium, Lerntagebuch und Übungsgruppen",
+      "kosten": "CHF 4'100",
+      "abschluss": "Zertifikat myPeer Coach, mit Eintrag auf der Suchplattform",
+      "hinweis": "4 bis 5 Lehrgänge pro Jahr mit 8 bis 12 Personen. Voraussetzung: mindestens zwei Jahre eigene Betroffenheit.",
       "url": "https://www.mypeer.ch/kurse/coaches-lehrgaenge/",
       "link": "mypeer.ch"
+    },
+    {
+      "typ": "lehrgang",
+      "title": "Betroffene beraten Betroffene",
+      "provider": "mensch-zuerst schweiz (People First)",
+      "region": "Rorschach",
+      "bereich": "Lernschwierigkeiten",
+      "umfang": "336 Stunden: 32 Tage Lehrgang und 10 Tage Vertiefung, erarbeitet in Rollenspielen",
+      "kosten": "CHF 2'500",
+      "abschluss": "Zertifikat von mensch-zuerst schweiz",
+      "hinweis": "Ohne Aufnahmebedingungen, Klassen mit 10 bis 16 Personen.",
+      "url": "https://www.mensch-zuerst.ch/",
+      "link": "mensch-zuerst.ch"
+    },
+    {
+      "typ": "lehrgang",
+      "title": "Peer-Ausbildung Forensik",
+      "provider": "Forensik Praxis Bern AG",
+      "region": "Bern",
+      "bereich": "Straf- und Massnahmenvollzug",
+      "umfang": "ca. 850 Stunden: 36 Tage Präsenz, 190 Stunden Praktikum, 9 Tage Supervision, rund 300 Stunden Selbststudium",
+      "kosten": "CHF 7'400",
+      "abschluss": "Noch ohne Zertifizierung, Gespräche laufen",
+      "hinweis": "Ein Lehrgang pro Jahr mit 12 Plätzen, Warteliste. Für Menschen mit eigener Erfahrung im Vollzug.",
+      "url": "https://forensik-praxis-bern.ch/",
+      "link": "forensik-praxis-bern.ch"
+    },
+    {
+      "typ": "praxis",
+      "title": "Peer-Mitarbeit in Ausbildung",
+      "provider": "Sozialwerk Pfarrer Sieber",
+      "region": "Zürich",
+      "bereich": "Sucht, Armut, Obdachlosigkeit",
+      "umfang": "Zwei Jahre, praxisintegriert mit 40 Prozent, z. B. im Gassencafé oder in der Gassenarbeit",
+      "kosten": "Keine, du bist angestellt",
+      "abschluss": "Arbeitszeugnis",
+      "hinweis": "2 bis 3 Plätze alle zwei Jahre. Voraussetzung u. a. zwei Jahre Abstand zur Sucht.",
+      "url": "https://www.swsieber.ch/",
+      "link": "swsieber.ch"
+    },
+    {
+      "typ": "praxis",
+      "title": "Genesungsbegleitung intern",
+      "provider": "Stiftung Wisli",
+      "region": "Bülach",
+      "bereich": "Psychiatrie",
+      "umfang": "Einzelbegleitung als Mitarbeiter:in in Ausbildung, angelehnt an EX-IN",
+      "kosten": "Keine, du bist angestellt",
+      "abschluss": "Intern",
+      "hinweis": "Eine Person pro Jahr. Ausserdem arbeiten bereits ausgebildete Genesungsbegleitende an drei Standorten.",
+      "url": "https://www.wisli.ch/",
+      "link": "wisli.ch"
+    },
+    {
+      "typ": "pool",
+      "title": "Peer-Begleitung bei Krebs",
+      "provider": "Krebsliga Schweiz",
+      "region": "Bern, schweizweit",
+      "bereich": "Krebs",
+      "umfang": "Kein Lehrgang: persönliches Interview, themenbezogene Schulungen, Supervision und Austausch",
+      "kosten": "Keine",
+      "abschluss": "Kein Zertifikat, ehrenamtliche Tätigkeit",
+      "hinweis": "Rund 115 aktive Peers, Warteliste.",
+      "url": "https://peerplattform.krebsliga.ch/",
+      "link": "peerplattform.krebsliga.ch"
     }
   ],
-  "luecken": "Für die italienischsprachige Schweiz haben wir bisher keine eigenständige Peer-Ausbildung gefunden. Die meisten Ausbildungen richten sich an Menschen mit psychischer Krisenerfahrung und ihre Angehörigen. myPeer ist eines der wenigen Angebote, das auch körperliche Erkrankungen, Behinderung und Sucht abdeckt. Hinweise nehmen wir gerne entgegen.",
+  "vergleich": [
+    {
+      "name": "Forensik Praxis Bern",
+      "praesenz": 360,
+      "praktika": 190,
+      "selbst": 300,
+      "kosten": 7400
+    },
+    {
+      "name": "EX-IN Schweiz",
+      "praesenz": 312,
+      "praktika": 190,
+      "selbst": 300,
+      "kosten": 5800
+    },
+    {
+      "name": "EX-IN Netzwerk Gesundheit",
+      "praesenz": 228,
+      "praktika": 120,
+      "selbst": 300,
+      "kosten": 7300
+    },
+    {
+      "name": "HETSL Lausanne",
+      "praesenz": 264,
+      "praktika": 150,
+      "selbst": 0,
+      "kosten": 7500
+    },
+    {
+      "name": "mensch-zuerst",
+      "praesenz": 336,
+      "praktika": 0,
+      "selbst": 0,
+      "kosten": 2500
+    },
+    {
+      "name": "VASK Bern (Angehörige)",
+      "praesenz": 240,
+      "praktika": 65,
+      "selbst": 0,
+      "kosten": 6500
+    },
+    {
+      "name": "myPeer",
+      "praesenz": 63,
+      "praktika": 0,
+      "selbst": 65,
+      "kosten": 4100
+    }
+  ],
+  "vergleichHinweis": "Stunden laut Angaben der Anbieter. Nicht alle weisen Selbststudium in Stunden aus, die Zahlen sind deshalb ein Hinweis auf die Struktur, keine Rangliste.",
+  "finanzierung": "Eine reguläre Finanzierung über Bund oder Krankenkasse gibt es nicht. Je nach Situation übernehmen IV, Sozialdienst, kantonale Stellen, RAV oder Stiftungen einen Teil. Frag beim Anbieter nach, viele kennen die Wege.",
+  "erkenntnisse": [
+    {
+      "title": "Viele Wege, kein Standard",
+      "text": "Von 130 bis rund 850 Stunden, vom Hochschulzertifikat bis zur bezahlten Ausbildungsstelle: Peer-Ausbildung ist in der Schweiz sehr unterschiedlich organisiert."
+    },
+    {
+      "title": "Ein gemeinsamer Kern",
+      "text": "Überall zählen reflektierte Erfahrung, Stabilität, Rollenklarheit und Kommunikation. Peer-Arbeit ist professionell gerahmte Erfahrungsweitergabe."
+    },
+    {
+      "title": "Lernen im Austausch",
+      "text": "Gruppenarbeit, Rollenspiele und Reflexion stehen im Zentrum, Frontalunterricht ist die Ausnahme."
+    },
+    {
+      "title": "Qualität über die Ausbildung hinaus",
+      "text": "Eine Re-Zertifizierung gibt es kaum. Supervision, Begleitung und Rückmeldungen der Ratsuchenden sind darum besonders wichtig."
+    },
+    {
+      "title": "Vom Abschluss zur Stelle",
+      "text": "Der Übergang in eine bezahlte Tätigkeit ist nicht geregelt. Erster und zweiter Arbeitsmarkt, Ehrenamt und Pools bestehen nebeneinander."
+    }
+  ],
+  "luecken": "Sechs der zehn befragten Institutionen arbeiten im Bereich Psychiatrie, aus dem Tessin hat niemand teilgenommen. Für körperliche Erkrankungen gibt es erst wenige Angebote, etwa myPeer oder die Krebsliga. Hinweise auf weitere Ausbildungen nehmen wir gerne entgegen.",
+  "weitere": [
+    {
+      "title": "Recovery College",
+      "text": "Kurse und Workshops, in denen Fachpersonen und Menschen mit Krisenerfahrung gemeinsam unterrichten. In Bern, Zürich, der Ostschweiz, St. Gallen und Schaffhausen.",
+      "url": "https://www.recoverycollegebern.ch/"
+    },
+    {
+      "title": "Recovery Wege entdecken",
+      "text": "Seminar von Pro Mente Sana zur Stärkung von Resilienz und Selbstmanagement, geleitet im Tandem von einer Fachperson und einer Person mit eigener Krankheitserfahrung.",
+      "url": "https://promentesana.ch/selbstbestimmt-genesen/angebote-zur-genesung/recovery-wege-entdecken"
+    },
+    {
+      "title": "Intentional Peer Support (IPS)",
+      "text": "International verbreitetes Training, wie Peers Beziehungen auf Augenhöhe aufbauen. Grundlage ist das Buch von Shery Mead.",
+      "url": "https://www.intentionalpeersupport.org/"
+    }
+  ],
   "links": [
     {
       "title": "Dachverband Peerarbeit Schweiz",
@@ -116,32 +309,6 @@
     {
       "title": "Vorbereitet in die Rolle",
       "text": "Wir bereiten Peers auf das jeweilige Angebot vor und begleiten sie: Rollen, Abgrenzung, Umgang mit Krisen und Datenschutz."
-    }
-  ],
-  "dachverband": {
-    "name": "Dachverband Peerarbeit Schweiz",
-    "url": "https://peer-dachverband.org/"
-  },
-  "weitere": [
-    {
-      "title": "Recovery College",
-      "text": "Kurse und Workshops, in denen Fachpersonen und Menschen mit Krisenerfahrung gemeinsam unterrichten. In Bern, Zürich, der Ostschweiz, St. Gallen und Schaffhausen.",
-      "url": "https://www.recoverycollegebern.ch/"
-    },
-    {
-      "title": "Recovery Wege entdecken",
-      "text": "Seminar von Pro Mente Sana zur Stärkung von Resilienz und Selbstmanagement, geleitet im Tandem von einer Fachperson und einer Person mit eigener Krankheitserfahrung.",
-      "url": "https://promentesana.ch/selbstbestimmt-genesen/angebote-zur-genesung/recovery-wege-entdecken"
-    },
-    {
-      "title": "Intentional Peer Support (IPS)",
-      "text": "International verbreitetes Training, wie Peers Beziehungen auf Augenhöhe aufbauen. Grundlage ist das Buch von Shery Mead.",
-      "url": "https://www.intentionalpeersupport.org/"
-    },
-    {
-      "title": "Netzwerk Gesundheit Schweiz",
-      "text": "Peer-Büro für die ambulante Peer-Arbeit und interne Akademie mit Lehrgang-Modulen, Betreuung und Supervision.",
-      "url": "https://www.netzwerkgesundheit.ch/"
     }
   ]
 }

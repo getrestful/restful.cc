@@ -780,4 +780,28 @@ dd,.kpi small{hyphens:auto}
 @media (max-width:640px){.cobrand{margin-left:8px;gap:8px}.cobrand img{height:40px}}
 .edu-sub{font-size:clamp(24px,2.4vw,30px);margin-top:56px}
 .edu-sub i{font-style:italic;color:var(--terra)}
-.edu-links.edu-links-tight{margin-top:20px}
+.edu-links.edu-links-tight{margin-top:20px;grid-template-columns:repeat(3,1fr)}
+@media(max-width:960px){.edu-links.edu-links-tight{grid-template-columns:1fr}}
+/* Peer-Seite: Vergleich und Erkenntnisse */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.cmp-col{background:var(--white);border:1px solid var(--line);border-radius:28px;padding:28px}
+.cmp-h{font-size:22px}
+.cmp-legend{font-size:13.5px;color:var(--ink-soft);margin:6px 0 18px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.cmp-legend .sw{display:inline-block;width:11px;height:11px;border-radius:3px;margin-left:6px}
+.cmp-legend .sw:first-child{margin-left:0}
+.cmp-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.cmp-list li{display:grid;grid-template-columns:170px 1fr 64px;align-items:center;gap:12px;font-size:14px}
+.cmp-name{color:var(--ink)}
+.cmp-bar{display:flex;height:14px;border-radius:7px;background:var(--cream);overflow:hidden}
+.cmp-val{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.sw-p{background:var(--navy)}.sw-k{background:var(--terra)}.sw-s{background:var(--lav)}.sw-c{background:var(--terra)}
+.cmp-note{font-size:13.5px;color:var(--ink-soft);margin-top:14px;max-width:820px}
+.edu-fin{margin-top:24px;background:var(--sand);border-radius:24px;padding:22px 26px;max-width:820px}
+.edu-fin b{font-family:var(--serif);font-weight:var(--hw);font-size:21px;line-height:1.25;display:block;margin-bottom:6px}
+.edu-find{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:f}
+.edu-find li{counter-increment:f;background:var(--white);border:1px solid var(--line);border-radius:24px;padding:24px;display:grid;gap:8px;align-content:start}
+.edu-find li::before{content:"0" counter(f);font-family:var(--serif);font-size:30px;color:var(--terra);line-height:1}
+.edu-find b{font-family:var(--serif);font-weight:var(--hw);font-size:19px;line-height:1.2}
+.edu-find span{font-size:14.5px;color:var(--ink-soft)}
+@media(max-width:960px){.cmp{grid-template-columns:1fr}}
+@media(max-width:560px){.cmp-col{padding:22px}.cmp-list li{grid-template-columns:1fr 56px;gap:4px 10px}.cmp-name{grid-column:1/-1}}

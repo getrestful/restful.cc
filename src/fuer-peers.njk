@@ -5,7 +5,7 @@ title: "Peer-Ausbildungen in der Schweiz: Übersicht für Peers · restful"
 description: "Für ausgebildete und angehende Peers: Übersicht über Peer-Ausbildungen in der Schweiz, nützliche Links und wie du mit restful als Peer arbeiten kannst."
 noindex: true
 ---
-{#- Entwurf: noch nicht im Menü verlinkt, nur Deutsch, für Suchmaschinen gesperrt. Inhalte in src/_i18n/de/peers.json #}
+{#- Entwurf: noch nicht im Menü verlinkt, nur Deutsch, für Suchmaschinen gesperrt. Inhalte in src/_i18n/de/peers.json, Grundlage: Analyse Peerarbeit (Umfrage Dachverband, Mai 2026) #}
 {% from "icon.njk" import icon %}
 {% from "macros.njk" import art, talk with context %}
 {%- set pe = i18n.de.peers %}
@@ -17,7 +17,7 @@ noindex: true
       <div>
         <span class="zg-label">Für ausgebildete und angehende Peers</span>
         <h1>Deine Erfahrung als Stärke, <i>mit der passenden Ausbildung.</i></h1>
-        <p class="sub">Du hast selbst eine Krise, eine Erkrankung oder eine schwierige Lebensphase erlebt und möchtest andere begleiten? Oder du bist bereits ausgebildet? Hier findest du eine Übersicht über Peer-Ausbildungen in der Schweiz und nützliche Anlaufstellen.</p>
+        <p class="sub">Du hast selbst eine Krise, eine Erkrankung oder eine schwierige Lebensphase erlebt und möchtest andere begleiten? Oder du bist bereits ausgebildet? Hier findest du zehn Peer-Ausbildungen in der Schweiz im Vergleich, mit Umfang, Kosten und Voraussetzungen.</p>
         <div class="ctas"><a class="btn btn-dark" href="#ausbildungen">Ausbildungen ansehen</a><a class="btn btn-line" href="#mit-restful">Mit restful arbeiten</a></div>
       </div>
       {{ art(2, "blob") }}
@@ -27,9 +27,9 @@ noindex: true
 
 <section class="pt0" aria-labelledby="grundlagen-titel">
   <div class="wrap">
-    <p class="kicker">Peer-Arbeit</p>
-    <h2 id="grundlagen-titel">Was Peers <i>ausmacht</i></h2>
-    <div class="m-grid m-grid-3">
+    <p class="kicker">Voraussetzungen</p>
+    <h2 id="grundlagen-titel">Was Ausbildungen <i>von dir erwarten</i></h2>
+    <div class="m-grid">
       {%- for g in pe.grundlagen %}
       <div class="m-card"><span class="k">0{{ loop.index }}</span><h3>{{ g.title }}</h3><p>{{ g.text }}</p></div>
       {%- endfor %}
@@ -41,29 +41,75 @@ noindex: true
   <div class="wrap">
     <p class="kicker">Übersicht</p>
     <h2 id="ausbildungen-titel">Peer-Ausbildungen <i>in der Schweiz</i></h2>
-    <p class="lead">Eine Recherche von restful für den <a href="{{ pe.dachverband.url }}" target="_blank" rel="noopener">{{ pe.dachverband.name }}</a>. Angaben zu Daten, Kosten und Aufbau ändern sich, bitte jeweils beim Anbieter prüfen.</p>
+    <p class="lead">Eine Recherche von restful für den <a href="{{ pe.dachverband.url }}" target="_blank" rel="noopener">{{ pe.dachverband.name }}</a>: {{ pe.quelle }} Angaben zu Daten und Kosten ändern sich, bitte jeweils beim Anbieter prüfen.</p>
+    {%- for ty in pe.typen %}
+    <h3 class="edu-sub">{{ ty.title }} <i>{{ ty.sub }}</i></h3>
     <div class="edu-grid">
-      {%- for a in pe.ausbildungen %}
+      {%- for a in pe.ausbildungen %}{% if a.typ == ty.key %}
       <article class="edu">
         <div class="tags"><span class="tag g">{{ a.region }}</span><span class="tag f">{{ a.bereich }}</span></div>
         <h3>{{ a.title }}</h3>
         <p class="edu-prov">{{ a.provider }}</p>
         <dl>
-          <dt>Aufbau</dt><dd>{{ a.aufbau }}</dd>
+          <dt>Umfang</dt><dd>{{ a.umfang }}</dd>
+          <dt>Kosten</dt><dd>{{ a.kosten }}</dd>
           <dt>Abschluss</dt><dd>{{ a.abschluss }}</dd>
         </dl>
         <p class="edu-note">{{ a.hinweis }}</p>
         <a class="ev-link" href="{{ a.url }}" target="_blank" rel="noopener">{{ a.link }} ↗<span class="sr-only"> (öffnet in neuem Fenster)</span></a>
       </article>
-      {%- endfor %}
+      {%- endif %}{% endfor %}
     </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="pt0" aria-labelledby="vergleich-titel">
+  <div class="wrap">
+    <p class="kicker">Im Vergleich</p>
+    <h2 id="vergleich-titel">Umfang <i>und Kosten</i></h2>
+    {%- set maxH = 850 %}{% set maxK = 7500 %}
+    <div class="cmp">
+      <div class="cmp-col">
+        <h3 class="cmp-h">Stunden pro Lehrgang</h3>
+        <p class="cmp-legend"><span class="sw sw-p"></span>Präsenz <span class="sw sw-k"></span>Praktikum <span class="sw sw-s"></span>Selbststudium</p>
+        <ul class="cmp-list">
+          {%- for v in pe.vergleich %}{% set tot = v.praesenz + v.praktika + v.selbst %}
+          <li><span class="cmp-name">{{ v.name }}</span><span class="cmp-bar" aria-hidden="true"><span class="sw-p" style="width:{{ (v.praesenz / maxH * 100) | round(1) }}%"></span><span class="sw-k" style="width:{{ (v.praktika / maxH * 100) | round(1) }}%"></span><span class="sw-s" style="width:{{ (v.selbst / maxH * 100) | round(1) }}%"></span></span><span class="cmp-val">{{ tot }} h<span class="sr-only">: {{ v.praesenz }} Präsenz, {{ v.praktika }} Praktikum, {{ v.selbst }} Selbststudium</span></span></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <div class="cmp-col">
+        <h3 class="cmp-h">Kosten pro Person</h3>
+        <p class="cmp-legend">in CHF, Teilnahmegebühr</p>
+        <ul class="cmp-list">
+          {%- for v in pe.vergleich %}
+          <li><span class="cmp-name">{{ v.name }}</span><span class="cmp-bar" aria-hidden="true"><span class="sw-c" style="width:{{ (v.kosten / maxK * 100) | round(1) }}%"></span></span><span class="cmp-val">{{ v.kosten | string | replace(r/(\d)(\d{3})$/, "$1'$2") }}</span></li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </div>
+    <p class="cmp-note">{{ pe.vergleichHinweis }}</p>
+    <div class="edu-fin"><b>Wer bezahlt die Ausbildung?</b><p>{{ pe.finanzierung }}</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="erkenntnisse-titel">
+  <div class="wrap">
+    <p class="kicker">Erkenntnisse</p>
+    <h2 id="erkenntnisse-titel">Was die Umfrage <i>zeigt</i></h2>
+    <ol class="edu-find">
+      {%- for e in pe.erkenntnisse %}
+      <li><b>{{ e.title }}</b><span>{{ e.text }}</span></li>
+      {%- endfor %}
+    </ol>
+    <p class="edu-gap">{{ pe.luecken }}</p>
     <h3 class="edu-sub">Weitere Bildungsangebote <i>für Peers</i></h3>
     <div class="edu-links edu-links-tight">
       {%- for w in pe.weitere %}
       <a href="{{ w.url }}" target="_blank" rel="noopener"><b>{{ w.title }}</b><span>{{ w.text }}</span><span class="sr-only"> (öffnet in neuem Fenster)</span></a>
       {%- endfor %}
     </div>
-    <p class="edu-gap">{{ pe.luecken }}</p>
   </div>
 </section>
 
